@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panificadora Florença</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#faf7f2;
+  color:#333;
+}
+
+header{
+  background:linear-gradient(135deg,#b86b25,#e8a55b);
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+  border-bottom-left-radius:25px;
+  border-bottom-right-radius:25px;
+}
+
+header h1{
+  font-size:30px;
+}
+
+header p{
+  margin-top:8px;
+  opacity:.95;
+}
+
+main{
+  padding:18px;
+}
+
+.card{
+  background:white;
+  border-radius:18px;
+  padding:18px;
+  margin-bottom:16px;
+  box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+
+.card h2{
+  color:#b86b25;
+  margin-bottom:12px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.item{
+  background:#fff4e6;
+  border-radius:14px;
+  text-align:center;
+  padding:18px;
+  transition:.2s;
+}
+
+.item:active{
+  transform:scale(.97);
+}
+
+.emoji{
+  font-size:34px;
+  display:block;
+  margin-bottom:8px;
+}
+
+.btn{
+  display:block;
+  width:100%;
+  background:#b86b25;
+  color:white;
+  text-align:center;
+  text-decoration:none;
+  padding:14px;
+  border-radius:12px;
+  margin-top:10px;
+  font-weight:bold;
+}
+
+.status{
+  display:inline-block;
+  background:#eef8ee;
+  color:#2f7d32;
+  padding:8px 12px;
+  border-radius:20px;
+  margin-top:10px;
+  font-size:14px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  color:#666;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🥖 Panificadora Florença</h1>
+  <p>Sabor e tradição em cada fornada</p>
+
+  <div class="status" id="status"></div>
+</header>
+
+<main>
+
+<div class="card">
+  <h2>Sobre nós</h2>
+
+  <p>
+    A Panificadora Florença oferece produtos fresquinhos
+    todos os dias em Dois Vizinhos. Um ambiente acolhedor,
+    com qualidade e aquele cheirinho de pão saindo do forno.
+  </p>
+</div>
+
+<div class="card">
+  <h2>Nossos produtos</h2>
+
+  <div class="grid">
+    <div class="item">
+      <span class="emoji">🥖</span>
+      Pães
+    </div>
+
+    <div class="item">
+      <span class="emoji">🎂</span>
+      Bolos
+    </div>
+
+    <div class="item">
+      <span class="emoji">☕</span>
+      Café
+    </div>
+
+    <div class="item">
+      <span class="emoji">🍩</span>
+      Doces
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Contato</h2>
+
+  <p>📍 Avenida México, 146</p>
+  <p>📞 (46) 3536-6460</p>
+
+  <a class="btn"
+     href="https://maps.google.com/?q=Panificadora+Florença+Dois+Vizinhos">
+     Ver localização
+  </a>
+
+  <a class="btn"
+     href="tel:+554635366460">
+     Ligar agora
+  </a>
+</div>
+
+</main>
+
+<footer>
+  © 2026 Panificadora Florença
+</footer>
+
+<script>
+const hora = new Date().getHours();
+const status = document.getElementById("status");
+
+if(hora >= 7 && hora < 20){
+  status.innerHTML = "🟢 Aberto agora";
+}else{
+  status.innerHTML = "🔴 Fechado no momento";
+}
+</script>
+
+</body>
+</html>
